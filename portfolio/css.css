@@ -1,0 +1,127 @@
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-image: url(ims.jpg);
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+
+header {
+  background-color: rgba(240, 248, 255, 0.048);
+  font-size: larger;
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px rgba(0, 0, 0, 0.295) solid;
+  box-shadow: 10px 0px 30px rgba(0, 0, 0, 0.295);
+  overflow: hidden;
+}
+
+header h1 {
+  color: aliceblue;
+  margin-left: 20px;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+header nav ul li {
+  margin: 0 20px;
+}
+
+header nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  color: rgb(110, 110, 168);
+}
+
+section {
+  color: aliceblue;
+  padding: 40px;
+  text-align: center;
+  font-size: 25px;
+}
+section h1{
+  text-decoration: underline;
+  text
+}
+.name h3{
+  margin-top: 50px;
+}
+.name h2{
+  text-shadow: 5px 0px 10px rgb(0, 0, 0);
+  font-family: 'Times New Roman', Times, serif;
+  margin-top: 50px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  margin: 10px 0;
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  header nav ul li {
+    margin: 10px;
+  }
+
+  section {
+    padding: 20px;
+    font-size: 15px;
+  }
+
+  form {
+    width: 90%;
+  }
+
+  input,
+  textarea {
+    font-size: 14px;
+  }
+
+  button {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav ul li {
+    margin: 10px;
+  }
+
+  section {
+    padding: 30px;
+  }
+
+  form {
+    width: 80%;
+  }
+}
